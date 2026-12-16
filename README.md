@@ -1,68 +1,35 @@
-# Lior Shubert — `electric-puma`
+<h1 align="center">Lior Shubert</h1>
+<p align="center"><b>Founder of Electric Puma · AI video, automation & web</b></p>
 
-**AI creator · video & automation · founder of Electric Puma studio**
-
----
-
-## 👋 About
-
-I'm an AI-first creator and entrepreneur based in Cozumel, Mexico. I produce video and campaigns with AI tools, and build the automation and multi-agent pipelines that run that work end to end.
-
-What interests me is the point where creative meets engineering — not "using AI," but building systems that take a raw idea through prompt, production, and actual publishing without a human doing the plumbing every time.
-
-Whatever I figure out along the way, I release here and in my guides, so it can be reproduced instead of just admired. I work in Hebrew, English, and Spanish.
+<p align="center">
+  <a href="https://theelectricpuma.com"><img alt="Website" src="https://img.shields.io/badge/Website-theelectricpuma.com-111?style=flat-square"></a>
+  <a href="https://www.linkedin.com/in/lior-shubert-a19a073/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Lior%20Shubert-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
+  <a href="https://youtube.com/@theelectricpuma"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-@theelectricpuma-FF0000?style=flat-square&logo=youtube&logoColor=white"></a>
+  <a href="https://electricpuma.substack.com"><img alt="Substack" src="https://img.shields.io/badge/Substack-Electric%20Puma-FF6719?style=flat-square&logo=substack&logoColor=white"></a>
+</p>
 
 ---
 
-## 🔭 What I'm working on
+I run **Electric Puma**, a studio that builds AI video, websites and automation for businesses.
+Most of my work sits where creative production meets engineering: systems that take an idea from brief to a finished, published result, with a human approval step where it matters.
 
-- **AI video effect kits** — downloadable packages (assets, sound, full prompt, skill file) that let anyone reproduce a visual effect from scratch in AI tools.
-- **Multi-agent content systems** — pipelines where separate agents write, polish, verify, and publish an article or post for real, with a human approval gate before anything goes live.
-- **WordPress / Elementor automation** — publishing, SEO, and live site edits through APIs and MCP instead of clicking through an admin panel.
-- **Teaching AI video** — courses and guides in Hebrew and English, focused on the real process rather than the trick.
+Based in Cozumel, Mexico. I work in Hebrew, English and Spanish.
 
----
+### What I build
 
-## ⭐ Featured project
+- **Multi-agent content pipelines.** Separate agents research, write, edit, verify and publish articles and posts, with a review gate before anything goes live.
+- **AI video production.** Commercials, explainers and social video made with generative models, voice and automated editing.
+- **Web and SEO automation.** WordPress and Elementor sites managed through APIs and MCP: publishing, on-page SEO and live edits.
+- **Claude Code skills and tooling.** Reusable skills that make AI assistants reliable for day-to-day business work.
 
-### [`ceiling-fan-transition`](https://github.com/electric-puma/ceiling-fan-transition)
+### Featured
 
-A complete kit for reproducing the **ceiling fan transition** — image swaps synced to the motion of the fan blades.
+**[memory-tech](https://github.com/electric-puma/memory-tech)**: a Claude Code skill that reviews your recent sessions and turns them into clean, reviewed project memory. [Project page →](https://electric-puma.github.io/memory-tech/)
 
-Inside: a transparent-background fan image, 5 sample images with 5 matching sound effects, the full prompt including the geometry and timing of the transition, and a `SKILL.md` version for installing it as a skill.
+### Stack
 
-Download it, point Claude Code or Codex at the folder, swap in your own images — and the effect runs with your characters.
+`Claude Code` `MCP` `Python` `Node.js` `Bash` `REST APIs` `WordPress` `Elementor` `Google Search Console` `Meta Ads API` `HyperFrames` `ElevenLabs` `Higgsfield`
 
----
+### Contact
 
-## 🧰 Tools & tech
-
-**AI & automation**
-Claude Code · MCP (Model Context Protocol) · multi-agent architectures · Python · Node.js · Bash · REST APIs
-
-**Video & image**
-HyperFrames · Seedance · Higgsfield · Nano Banana · ElevenLabs (TTS) · CapCut · Canva
-
-**Web & publishing**
-WordPress · Elementor · Polylang · Google Search Console · Meta Ads API
-
-**Process**
-Obsidian as a second brain · Markdown · Git · AppleScript
-
----
-
-## 📬 Where to find me
-
-| | |
-|---|---|
-| 🌐 Studio site | [theelectricpuma.com](https://theelectricpuma.com) |
-| ✍️ Substack (English) | [electricpuma.substack.com](https://electricpuma.substack.com) |
-| ▶️ YouTube (Hebrew) | [@theelectricpuma](https://youtube.com/@theelectricpuma) |
-| 📸 Instagram | [@theelectricpuma](https://www.instagram.com/theelectricpuma/) (HE) · [@electric_pum_ai](https://www.instagram.com/electric_pum_ai/) (EN) · [@electricpumalatino](https://www.instagram.com/electricpumalatino/) (ES) |
-| 🎵 TikTok | [@electric_puma_il](https://www.tiktok.com/@electric_puma_il) (HE) · [@liorshubert](https://www.tiktok.com/@liorshubert) (ES) |
-| 💼 LinkedIn | [Lior Shubert](https://www.linkedin.com/in/lior-shubert-a19a073/) |
-| ✉️ Email | liorshubert@gmail.com |
-
----
-
-> If something here is useful to you — take it, reproduce it, improve it. That's the whole point.
+For projects and collaborations: [theelectricpuma.com](https://theelectricpuma.com) · [LinkedIn](https://www.linkedin.com/in/lior-shubert-a19a073/)

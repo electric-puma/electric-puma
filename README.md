@@ -26,6 +26,8 @@ Based in Cozumel, Mexico. I work in Hebrew, English and Spanish.
 
 **[memory-tech](https://github.com/electric-puma/memory-tech)**: a Claude Code skill that reviews your recent sessions and turns them into clean, reviewed project memory. [Project page →](https://electric-puma.github.io/memory-tech/)
 
+**[disk-cleaner](https://github.com/electric-puma/disk-cleaner)**: a Claude Code skill that installs a safe disk-cleanup app in your own Claude account. It scans read-only and moves only what you approve to the Trash, never deleting permanently. [Project page →](https://electric-puma.github.io/disk-cleaner/)
+
 ### Stack
 
 `Claude Code` `MCP` `Python` `Node.js` `Bash` `REST APIs` `WordPress` `Elementor` `Google Search Console` `Meta Ads API` `HyperFrames` `ElevenLabs` `Higgsfield`
